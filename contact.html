@@ -1,38 +1,85 @@
-</html>
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="styles.css">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="styles.css">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
 </head>
 
 <body>
+  <header>
+    <a href="#" class="logo">Logo</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="#" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section>
+    <img src="img/stars.png" alt="stars" id="stars">
+    <img src="img/moon.png" alt="moon" id="moon">
+    <img src="img/mountains_behind.png" alt="mountains_behind" id="mountains_behind">
+    <h2 id="text">Moon Light</h2>
+    <a href="#sec" id="btn">Explore</a>
+    <img src="img/mountains_front.png" alt="mountains_front" id="mountains_front">
+  </section>
+  <div class="sec" id="sec">
+    <h2>Parallax Scrolling Effects</h2>
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam impedit provident sunt. Dignissimos, iste,
+      labore illo necessitatibus minus incidunt dolore explicabo quasi quaerat consequatur soluta autem? Similique modi
+      maxime dolor!
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam impedit provident sunt. Dignissimos, iste,
+      labore illo necessitatibus minus incidunt dolore explicabo quasi quaerat consequatur soluta autem? Similique modi
+      maxime dolor!
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam impedit provident sunt. Dignissimos, iste,
+      labore illo necessitatibus minus incidunt dolore explicabo quasi quaerat consequatur soluta autem? Similique modi
+      maxime dolor!<br><br>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam impedit provident sunt. Dignissimos, iste,
+      labore illo necessitatibus minus incidunt dolore explicabo quasi quaerat consequatur soluta autem? Similique modi
+      maxime dolor!
+      olor sit amet consectetur adipisicing elit. Quisquam impedit provident sunt. Dignissimos, iste,
+      labore illo necessitatibus minus incidunt dolore explicabo quasi quaerat consequatur soluta autem? Similique modi
+      maxime dolor!
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam impedit provident sunt. Dignissimos, iste,
+      labore illo necessitatibus minus
+      <br><br>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam impedit provident sunt. Dignissimos, iste,
+      labore illo necessitatibus minus incidunt dolore explicabo quasi quaerat consequatur soluta autem? Similique modi
+      maxime dolor!
+      olor sit amet consectetur adipisicing elit. Quisquam impedit provident sunt. Dignissimos, iste,
+      labore illo necessitatibus minus incidunt dolore explicabo quasi quaerat consequatur soluta autem? Similique modi
+      maxime dolor!
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam impedit provident sunt. Dignissimos, iste,
+    </p>
 
-    <header>
-        <a href="#" class="logo">Logo</a>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="coffeeRecipe.html">About</a></li>
-                <li><a href="#">Work</a></li>
-                <li><a href="#" class="active">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    <a href="mailto:46391664+Ostrowskii@users.noreply.github.com">46391664+Ostrowskii@users.noreply.github.com</a>
-    <a href="tel:99999999999">(99) 9 9999 9999</a>
-    <!-- <section>
-        <img src="img/stars.png" alt="stars" id="stars">
-        <img src="img/moon.png" alt="moon" id="moon">
-        <img src="img/mountains_behind.png" alt="mountains_behind" id="mountains_behind">
-        <h2 id="text">Moon Light</h2>
-        <img src="img/mountains_front.png" alt="mountains_front" id="mountains_front">
-    </section> -->
+  </div>
+  <script>
+    let stars = document.getElementById('stars');
+    let moon = document.getElementById('moon');
+    let mountains_behind = document.getElementById('mountains_behind');
+    let text = document.getElementById('text');
+    let btn = document.getElementById('btn');
+    let mountains_front = document.getElementById('mountains_front');
+    let header = document.querySelector('header')
+
+    window.addEventListener('scroll', function () {
+      let value = window.scrollY;
+      stars.style.left = value * 0.25 + 'px';
+      moon.style.top = value * 1.05 + 'px';
+      mountains_behind.style.top = value * 0.5 + 'px';
+      mountains_front.style.top = value * 0 + 'px';
+      text.style.marginRight = value * 4 + 'px';
+      text.style.marginTop = value * 1.5 + 'px';
+      btn.style.marginTop = value * 1.5 + 'px';
+      header.style.top = value * 0.5 + 'px';
+    })
+  </script>
 </body>
 
 </html>
